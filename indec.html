@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IronFit Gym - Chinchwad</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">IronFit Gym</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#plans">Plans</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Transform Your Body</h1>
+        <p>Join IronFit Gym in Chinchwad Today</p>
+        <button onclick="scrollToPlans()">Join Now</button>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="plans">
+        <h2>Membership Plans</h2>
+        <div class="plan-container">
+            <div class="card">
+                <h3>Basic</h3>
+                <p>₹999 / Month</p>
+                <ul>
+                    <li>Gym Access</li>
+                    <li>Basic Equipment</li>
+                </ul>
+                <button>Join</button>
+            </div>
+
+            <div class="card">
+                <h3>Standard</h3>
+                <p>₹1499 / Month</p>
+                <ul>
+                    <li>Gym Access</li>
+                    <li>Personal Trainer</li>
+                </ul>
+                <button>Join</button>
+            </div>
+
+            <div class="card">
+                <h3>Premium</h3>
+                <p>₹1999 / Month</p>
+                <ul>
+                    <li>All Access</li>
+                    <li>Trainer + Diet Plan</li>
+                </ul>
+                <button>Join</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <h2>Our Trainers</h2>
+        <div class="trainer-container">
+            <div class="trainer">
+                <h3>Rahul Patil</h3>
+                <p>Strength Coach</p>
+            </div>
+
+            <div class="trainer">
+                <h3>Amit Sharma</h3>
+                <p>Fitness Expert</p>
+            </div>
+
+            <div class="trainer">
+                <h3>Vikas Singh</h3>
+                <p>Cardio Specialist</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form onsubmit="return validateForm()">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <input type="tel" id="phone" placeholder="Your Phone">
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 IronFit Gym | Chinchwad</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
